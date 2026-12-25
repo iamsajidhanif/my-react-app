@@ -1,0 +1,4 @@
+
+// 79. Context API Basic (Step 1: Create Context):
+import { createContext } from "react";
+export const UserContext = createContext();

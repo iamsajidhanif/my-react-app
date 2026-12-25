@@ -1,0 +1,703 @@
+
+**************************************************
+55. React Overview
+**************************************************
+========================================
+Lecture Objectives:
+========================================
+• What is React?
+• Why React was created?
+• What problems React solves?
+• Basic Concepts: Components, Virtual DOM & SPA
+
+
+========================================
+What is React?
+========================================
+• JavaScript Library created by Facebook (Meta)
+• Built for User Interfaces
+• Uses Reusable Components (Navbar, Sidebar, Card, Footer)
+• Structure:
+  - HTML (Grey Structure)
+  - CSS (Designing/ Paint) 
+  - JS (Make Building Functional)
+  - React (Enhanced UI)
+
+========================================
+Why React Was Created?
+========================================
+Challenges in Vanilla JS:
+• Large sope
+• Repetitive code
+• Manual DOM updates
+• Difficult maintenance
+
+========================================
+React Solutions:
+========================================
+• Reusable components
+• Fast UI updates
+• Easy maintenance
+
+========================================
+History of React:
+========================================
+• Created by Facebook (Meta) in 2013
+• Open-Source Technology
+• Trusted by Global Platforms (Netflix, Airbnb, WhatsApp Web, Discord)
+• Boosts Performance & Developer Productivity
+
+========================================
+Component-Based Architecture:
+========================================
+• UI Broken into Independent Components
+• Examples: Navbar, Hero Section, Product Cards, Footer
+
+========================================
+Virtual DOM:
+========================================
+The Virtual DOM (VDOM) is a lightweight, in-memory representation of the user interface (UI) that React keeps in JavaScript to track changes and sync them efficiently with the browser's real DOM.
+
+• Virtual DOM: In-memory JavaScript tree of UI elements.
+• Real DOM: Browser's live tree of HTML nodes.
+
+========================================
+Single Page Application (SPA):
+========================================
+• Traditional App: Full page reload on every link click.
+• SPA: Renders dynamic content on a single page without reloading.
+• Result: Ultra-smooth, desktop-like user experience.
+
+========================================
+Why Companies Choose React?
+========================================
+• High Performance & Fast Speed
+• Code Reusability
+• Easy Mantenarce
+• Massive Ecosystem & Ready-Made Libraries
+
+
+**************************************************
+56. React vs Vanilla JS
+**************************************************
+========================================
+Lecture Agenda:
+========================================
+• Understanding Vanilla JavaScript
+• Exploring React core concepts
+• Comparing Vanilla JS vs React
+
+========================================
+Vanilla JS:
+========================================
+• Plain JavaScmpt without external libraries or frameworks.
+• Directly manipulates HTML and CSS elements.
+
+========================================
+Cooking Analogy:
+========================================
+Vanilla JS:
+• Preparing every raw ingredient manually from scratch.
+• Ideal for small, simple portfolio websites.
+• Becomes difficult to maintain as application complexity grows.
+
+========================================
+React:
+========================================
+• Assembling pre-packaged, ready-to-use ingredients efficiently.
+
+========================================
+Problems with Vanilla JavaScript:
+========================================
+• Imperative programming requiring step-by-step DOM updates.
+• Repetitive code across multiple UI elements.
+• Difficult to Manage in Larger Applications.
+• Poor UI component reusability.
+
+========================================
+React Core Advantages:
+========================================
+• Declarative programming focused on desired UI output.
+• Reusable components.
+• Built on JS library.
+• High code reusability across projects.
+
+========================================
+Core Philosophical Difference:
+========================================
+• Vanilla JS: Imperative - Instructs, HOW to update the DOM step-by-step.
+• React: Declarative - Specifies, WHAT the UI should look like based on state.
+
+========================================
+React Core Advantages:
+========================================
+• Built on JS library
+• Reusable components
+• Declarative programming focused on desired UI output
+• High reusability of code across project
+
+========================================
+Purpose to create React:
+========================================
+• Less Code
+• Fast UI Updates
+• Reuse Components
+• Better Performance
+
+========================================
+React vs Vanilla JS:
+========================================
+• DOM Updates: Virtual DOM (React) vs Manual Real DOM (Vanilla JS)
+• Codebase Size: Less Code (Reat) vs Verbose Code (Vanilla JS)
+• Maintenance: Easy Maintainability (React) vs Hard to Maintain (Vanilla JS)
+• Reusability: High Component Reusability (React) vs Low Reusability (Vanilla JS)
+
+========================================
+When to Use React:
+========================================
+• Complex dashboards and admin panels
+• Large e-commerce platforms
+• Scalable social media platforms like Facebook and Instagram
+
+========================================
+Key Interview Takeaways:
+========================================
+Is React a pmgramming language?
+No, it is a JavaScript UI library.
+
+Does React replace JS?
+No, React depends directly on JS.
+
+Can we Build Something without React?
+Yes, we can.
+
+**************************************************
+57. Project Setup Part 1
+**************************************************
+========================================
+Lecture Agenda & Obj ectives:
+========================================
+• Create 1st project with the help of react
+• What is Node.js?
+• What is npm?
+• Create a React Project using Vite
+
+========================================
+Introduction
+========================================
+• Simple HTML/JS apps run directly in browser
+• React needs a build environment (Node. js)
+
+========================================
+What is Node.js?
+========================================
+• Node.Js is an environment which Runs JS outside the browser.
+• Enables local development server.
+• Comes packaged with npm.
+
+========================================
+Why React Needs Node.js?
+========================================
+• To install React
+• To create Project
+• To compile Project Files
+• To run Development Server
+
+========================================
+What is npm?
+========================================
+npm is a Node Package Manager, which installs libraries (React, Vite, etc.).
+
+========================================
+What is Vite (Bundler or Build Tool)
+========================================
+• Vite is a JavaScript "Bundler/ Build Tool" that helps developers build modern web applications quickly and efficiently.
+
+• Vite is also known for its speed and performance, and used by default for React project templates and Vue.
+
+• Vite is developed by Evan You, the creator of Vue.js.
+
+========================================
+How to create a React Project:
+========================================
+npm create vite@latest
+
+• Project name:
+my-react-app
+
+• Select a frarnework:
+React
+
+• Select a variant:
+JavaScript
+
+• Which linter to:
+ESLint
+
+• Add Vite DevTooIs?
+No
+
+• Install with npn and start now?
+No
+
+cd my-react-app (To change directory)
+npm install	(To create nod_modules folder)
+npm run dev	(To run local development server)
+
+
+**************************************************
+58. Project Setup Part 2
+**************************************************
+See "react" folder  in "Full Stack Development with MERN".
+
+========================================
+What is package.json?
+========================================
+package.json is an identity card for our project.
+
+**************************************************
+59. React Project Structure
+**************************************************
+See "react" folder  in "Full Stack Development with MERN".
+
+We create the following folders in order to work on our project:
+• assets: Images, icons, CSS (This folder is already created by vite)
+• components: Reusable UI
+• pages: Screen—level components
+• hooks: Custom React hooks
+• services: API calls
+• utils: Helper functions
+
+========================================
+Pages vs Components (Easy understanding):
+========================================
+• pages are rooms (Home.jsx | About.jsx | Profile.jsx | Logni.jsx) 
+• components are furniture (<Navbar /> | <Button /> | <Input /> | <Card />)
+• assets are decorations (icons, images)
+• utils are tools
+
+========================================
+How to manage Folder Structure?
+========================================
+• Easier for teams to maintain.
+• Large projects group files by "feature" instead of "type".
+
+========================================
+Feature-based Structure:
+========================================
+src/
+  features/
+    auth/
+      Login.jsx
+      Signup.jsx
+      authAPI.jsx
+    products/
+      ProductList.jsx
+      ProductCard.jsx
+
+========================================
+Suggestions:
+========================================
+• Meaningful names
+• Small components
+• Avoid duplicate code
+• Keep related files together
+• One responsibility per file
+
+
+**************************************************
+60. Installing TailwindCSS In React Project
+**************************************************
+See "react" folder  in "Full Stack Development with MERN".
+
+========================================
+What is Tailwind
+========================================
+• Utility—first CSS framework
+• No need to write custom CSS for most styling
+• Build responsive UIs faster
+• Highly customizablel
+
+========================================
+Difference b/w CSS and TailwindCSS
+========================================
+In CSS:
+.button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+In tailwind:
+<button className="bg-blue-500 text—white p-3 rounded">
+  Login
+</button>
+
+========================================
+Step 1: Installation of TailwindCSS thru CLI
+========================================
+npm install tailwindcss @tailwindcss/vite
+npm uninstall tailwindcss @tailwindcss/vite
+
+After installation, check "node_modules" folder and "package.json" file. You will find the "tailwindcss" folder in node_modules and tailwindcss in the dependencies of package.json file.
+
+========================================
+Step 2: Configuration of TailwindCSS with Vite
+========================================
+Open "vite.config.js" file and add the followings:
+
+Add:
+import tailwindcss from "@tailwindcss/vite"
+
+plugins: [
+  tailwindcss(),
+]
+
+========================================
+Step 3: Import TailwindCSS
+========================================
+src/index.CSS
+@import "tailwindcss";
+
+========================================
+Step 4: Restart the Server
+========================================
+Whenever we change something in "vite.config.js" file, we have to restart the server:
+
+npm run dev
+
+
+**************************************************
+61. JSX Syntax Part 1
+**************************************************
+========================================
+What is JSX?
+========================================
+• JSX is JavaScript XML.
+• JSX produces React “elements”.
+• It is a syntax extension for JavaScript.
+• We can write HTML-like markup directly inside JavaScript files.
+
+========================================
+What is XML?
+========================================
+• XML (Extensible Markup Language) is a text-based markup language and file format for storing, structuring, and sharing data in a way that both humans and software can read.
+
+========================================
+JSX Rule No. 1 (Fragmentation)
+========================================
+<>
+This is a fregment
+</>
+
+<React.Fragment>
+This is also a fregment
+</React.Fragment>
+
+<>
+If we want to keep multiple components here, we use JSX fregment.
+</>
+
+Wrong: 2+ elements cannot be returned without <div>
+return (
+  <h1>Hello</h1>
+  <p>Welcome</p>
+)
+
+Correct: Multiple elements can be returned in a <div>
+return (
+  <div>
+    <h1>Hello</h1>
+    <p>Welcome</p>
+  </div>
+)
+
+Better Way: Instead of <div>, React provides Fragmentation (< > </>)
+return (
+  <>
+    <h1>He110</h1>
+    <p>Welcome</p>
+  </>
+)
+
+========================================
+JSX Rule No. 2 (Self Closing Tag)
+========================================
+Close every tag properly.
+<img /> <br /> <input /> <hr />
+
+========================================
+JSX Rule No. 3 (camelCase)
+========================================
+We use camelCase in JSX.
+
+HTML: onclick, tabindex, readonly
+JSX: onClick, tabIndex, readonly
+
+========================================
+JSX Rule No. 4 (Embedding JS Expressions inside JSX)
+========================================
+We use variable name in {}.
+
+const name ="Ali";
+<h1>Hello {name}</h1>
+
+========================================
+JSX Rule No. 5 (class and href)
+========================================
+HTML: <div class="box">
+JSX: <div className="box">
+
+HTML: href="#"
+JSX: href="/"
+
+========================================
+JSX Rule No. 6 (JSX Comments)
+========================================
+HTML: <!-- Hello Students -->
+JSX: {/* Hello Students */}
+
+========================================
+JSX Rule No. 7 (JSX Attributes)
+========================================
+<input 
+  type="text"
+  placeholder="Enter Name"
+/>
+
+<img 
+  src="Logo.png"
+  alt="Logo"
+/>
+
+**************************************************
+62. JSX Syntax Part 2
+**************************************************
+========================================
+Ternary Operators
+========================================
+See "react" folder  in "Full Stack Development with MERN\react\my-react-app\App.jsx".
+
+Syntax: Condition ? truePart : falsePart
+
+function App() {
+  const isLoggedIn = true;
+
+return (
+    <>
+      <div>
+      {isLoggedIn ? <p>Login successful</p> : <p>Invalid user</p>}
+
+      </div>
+    </>
+)
+
+}
+
+**************************************************
+63. Components Basics
+**************************************************
+========================================
+What is a Component?
+========================================
+A component is a reusable piece of code, and its name must be in PascalCase.
+
+Purpose: Can be used multiple times.
+Example: Header, Footer, Navbar etc.
+
+========================================
+Functional Component
+========================================
+A "functional component" is simply a JavaScript function which returns JSX.
+
+**************************************************
+64. Props Part 1
+**************************************************
+========================================
+Props (Properties):
+========================================
+• In Props, we pass the value from Parent Component to Child Component:
+
+Parent Component --> Child Component
+
+• Purpose: To make component reusable
+• Props follow: One way data flow
+
+Instead of writing Props:
+<h1>Sajid</h1>
+<h1>Huzaifa</h1>
+<h1>Hamza</h1>
+
+========================================
+Props are Read-Only
+========================================
+• Props are read-only snapshots in time: every render receives a new version of props.
+
+• You can’t change props. When you need interactivity, you’ll need to set state.
+
+• Props are read-only value (We can't update the value from Child component)
+
+========================================
+Props Data Types
+========================================
+• String  --> name="Sajid"
+• Number  --> age={40} (number should be in {})
+• Boolean
+• Array
+• Object
+• Function
+• JSX
+
+========================================
+Destructuring the Props
+========================================
+See the file (Students.jsx & App.jsx)
+
+========================================
+Default Props
+========================================
+See the file (Students.jsx & App.jsx)
+
+
+**************************************************
+65. Props Part 2
+**************************************************
+Objective:
+• Children Prop
+• Prop Drilling
+
+## What is Children?
+React automatically provides a special prop called
+It contains everything written between the opening and closing tags of a component.
+Example
+•jsx
+Students</h2>
+</Card>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**************************************************
+SOME USEFULE INFORMATION AND CONCEPTS 
+**************************************************
+========================================
+What is Babel?
+========================================
+• Babel is a JavaScript Compiler.
+• It transorms (transpiles) JSX code into JS, which is understandable by a browser.
+
+========================================
+Difference b/w Library and framework
+========================================
+A library gives you flexibility, while a framework has some rules and regulations.
+
+• Library: A toolset that provides specific functionality.
+• Framework: A complete workshop including all toolsets and guidelines for building apps.
+
+React   (Library)   -> Toolset
+Vue     (Framework) -> Workshop
+Angular (Framework) -> Workshop
+
+========================================
+What is MVC
+========================================
+React works on MVC (Model View Controller):
+
+• Model:		  Database (Data Layer)
+• View:		    Frontend (UI)
+• Controller:	Backend (Business Logic Layer)
+
+========================================
+Development Build & Production Build
+========================================
+• The "development build" is not optimized.
+
+• To create a "production build", use the following command:
+npm run build	(To create a "build" or "production build")
+
+========================================
+What is Hooks?
+========================================
+• Hook provides the functionality to amend or update the DOM.
+• We can make a stateless component to statefull component.
+
+========================================
+React Developer Tools
+========================================
+• The easiest way to debug websites built with React is to install the "React Developer Tools" browser extension.
+
+• "React Developer Tools" is used to inspect React components, edit props and state, and identify performance problems.
+
+========================================
+Thunder Client (VSCode extension)
+========================================
+• Thunder Client (Alternative of Postman)
+• Thunder Client is a lightweight Rest API Client Ext for VSCode.
+• You can test APIs using CLI.
+
+========================================
+"use strict"
+========================================
+• We can enable strict mode in JS by using "use strict" keyword.
+• It is recommended to enable strict mode while working in React.
+
+========================================
+Mutable & Immutable?
+========================================
+mutate:     change
+mutable:    changeable (state)
+immutable:  unchangeable (props)
+
+========================================
+SWC (Speedy Web Complier)
+========================================
+• It is a high-performance JavaScript and TypeScript compiler written in Rust.
+
+• In Vite, JavaScript+SWC (or TypeScript+SWC) is a "project template option" that configures Vite to use "SWC" instead of "Babel" to compile your code.
+
+• Often used as a drop-in replacement for "Babel" compiler to significantly speed up the build process within a Vite project, especially for large applications; essentially providing faster compilation times compared to traditional JavaScript tools.
+
+========================================
+Key points about SWC in Vite
+========================================
+• Faster builds:
+SWC is designed to be significantly faster than traditional compilers like Babel, leading to quicker development and build times. 
+
+• Rust-based:
+SWC is written in Rust, which allows for efficient memory management and optimized performance. 
+
+• Integration with Vite:
+Vite seamlessly integrates SWC as a plugin to handle TypeScript and JSX transformations. 
+
+• Drop-in replacement for Babel:
+Developers can easily switch from Babel to SWC in their Vite projects with minimal configuration changes. 
+
+
+
+
+
+
+• module = piece of code / chunk (of any language).
+
+• A build (of a project) doesn't have any spaces - code is written contineously.
+
+• Redux provides the facility of "centerlization of data" by creating Store/ Context.
+
