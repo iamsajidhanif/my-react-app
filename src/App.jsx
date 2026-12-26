@@ -62,6 +62,15 @@ import InputPrevRef from "./Components/InputPrevRef";
 import FactorialMemo from "./Components/FactorialMemo"
 import ExpCalcMemo from "./Components/ExpCalcMemo";
 
+// 85. useCallback Hook:
+import IncrCallback from "./Components/IncrCallback";
+
+// 86. React.memo
+import ChildMemo from "./Components/ChildMemo";
+
+
+
+
 
 
 function App() {
@@ -233,7 +242,11 @@ function App() {
       {/* 84. useMemo Hook */}
       {/* <FactorialMemo /> */}
       {/* <ExpCalcMemo /> */}
+      {/* 85. useCallback Hook */}
+      {/* <IncrCallback /> */}
       {/* ======================================== */}
+      {/* 86. React.memo */}
+      {/* <ChildMemo /> */}
       
     </>
   );

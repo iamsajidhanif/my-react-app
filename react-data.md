@@ -558,7 +558,7 @@ Used to create and manage state (data) in a component.
 ### useEffect()
 Used to perform side effects such as API calls, timers, and updating the document title.
 
-`useEffect(() => { console.log(""Hello""); }, []);`
+`useEffect(() => { console.log("Hello"); }, [dependencies]);`
 
 ### useContext()
 Used to access shared data from Context without passing props through every component.
@@ -579,7 +579,7 @@ Used to remember the result of a calculation and avoid unnecessary recalculation
 ### useCallback()
 Used to remember a function between renders unless its dependencies change.
 
-`const handleClick = useCallback(() => { console.log("Hi"); }, []);`
+`const handleClick = useCallback(() => { console.log("Hi"); }, [dependencies]);`
 
 ### useReducer()
 Used to manage complex state using actions and a reducer function.
@@ -834,11 +834,11 @@ The core responsibilit of React is to render data or update data to the user.
   - Updating local storage
 
 ### useEffect Syntax:
-`useEffect(() => { // Side Effect }, [])`
+`useEffect(() => { // Side Effect }, [dependencies])`
 
-* useEffect is a function which aspects two parameters:
-  1. Arrow function: () => { // Side Effect }
-  2. Dependency array: [ ]
+* useEffect is a Special Function which aspects two parameters:
+  1. Arrow function: `() => { // Side Effect }`
+  2. Dependency array: `[ ]`
 
 ### setTimeout Syntax:
 `setTimeout(() => {}, seconds)`
@@ -1213,11 +1213,85 @@ Here:
 <br>
 
 # 84. useMemo Hook
-- Performance optimization
+- Performance optimization (Cache the value of expensive calculation)
 - Used to remember the result of a calculation to avoid unnecessary recalculations.
 
 ### useMemo() Syntax
 `const result = useMemo(() => a + b, [a, b]);`
+
+<br>
+<br>
+
+# 85. useCallback Hook
+- Function optimization (Cache a function)
+- Used to remember a function between renders unless its dependencies change.
+
+
+```
+Problem:
+Whenever we change sayHello(), the <Child /> component will also be re-rendered.
+
+const App = () => {
+  const sayHello = () => {
+    console.log("Hello");
+  };
+
+  return (
+    <div>
+      <Child onClick={sayHello} />
+    </div>
+  );
+};
+
+export default App;
+```
+
+> **Solution**: In order to avoid re-rendering the `<Child />` component, we use useCallback hook.
+
+### useCallback Syntax:
+`useCallback(() => { // Code }, [dependencies])`
+
+* useCallback is a Special Function which aspects two parameters:
+  1. Arrow function: `() => { // Side Effect }`
+  2. Dependency array: `[ ]`
+
+<br>
+<br>
+
+# 86. React.memo
+- React.memo saves its component from unnecessary re-rendering.
+
+- It works like a security guard and checks the change in the property of specific child component, if yes than re-render otherwise no.
+
+### Wrapping Child Component in React.memo()
+```
+// Without React.memo (child re-rendering)
+// export default Child1;
+
+// With React.memo (child not re-rendering)
+export default React.memo(Child1);
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1337,3 +1411,4 @@ A build (of a project) doesn't have any spaces - code is written contineously.
 
 Redux provides the facility of "centerlization of data" by creating Store/ Context.
 
+f
