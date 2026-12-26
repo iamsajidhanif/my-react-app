@@ -540,6 +540,90 @@ App -> Parent -> Child -> GrandChild
 # 66. State Basics
 See the files (Count.jsx, SetName.jsx, Toggle.jsx, Counter.jsx & App.jsx)
 
+## React Hooks
+- React hooks are **special functions** in React.
+
+- They allow functional components to use features like:
+  - State
+  - Lifecycle methods
+  - Context
+  - References
+
+## Basic React Hooks
+### useState()
+Used to create and manage state (data) in a component.
+
+`const [count, setCount] = useState(0);`
+
+### useEffect()
+Used to perform side effects such as API calls, timers, and updating the document title.
+
+`useEffect(() => { console.log(""Hello""); }, []);`
+
+### useContext()
+Used to access shared data from Context without passing props through every component.
+
+`const theme = useContext(ThemeContext);`
+
+### useRef()
+Used to store a value or access a DOM element without causing a re-render.	
+
+`const inputRef = useRef(null);`
+
+## Additional React Hooks
+### useMemo()
+Used to remember the result of a calculation and avoid unnecessary recalculations.
+
+`const result = useMemo(() => a + b, [a, b]);`
+
+### useCallback()
+Used to remember a function between renders unless its dependencies change.
+
+`const handleClick = useCallback(() => { console.log("Hi"); }, []);`
+
+### useReducer()
+Used to manage complex state using actions and a reducer function.
+
+`const [state, dispatch] = useReducer(reducer, initialState);`
+
+## 3. Custom Hooks
+### Custom Hook
+A user-created JavaScript function that uses React Hook to reuse component's logic.
+
+`const [theme, setTheme] = useTheme();`
+
+> Note: useTheme() is an example of a custom Hook, not a built-in React Hook.
+
+```
+Q. Whan a state is changed in a component, is that component re-rendered?
+
+Ans: Yes, all functions, arrays, objects and variables are re-defined.
+```
+
+## React Hooks - Summary
+```
+1. useState
+Managing component data
+
+2. useEffect
+API calls and side effects
+
+3. useContext
+Global state management
+
+4. useRef
+DOM access and references
+
+5. useMemo
+Performance optimization
+
+6. useCallback
+Function optimization
+
+7. useReducer
+Complex state management
+```
+
 <br>
 <br>
 
@@ -988,7 +1072,7 @@ React Router Hook: useSearchParams, query strings:
 
 ## Context API (Steps)
 1. Create Context
-2. Create or Generate Provider
+2. Create Provider
 3. Consume Context
 
 ### Step 1: Create Context
@@ -1029,17 +1113,111 @@ Context API: Shared Data Processing
 <br>
 
 # 80. Reusable Components & Patterns
+### Topic Brief
+- Reusable UI Components
+- Props Patterns
+- Component Composition
+- DRY Principles
+
+### Component Composition
+When we use multiple elements in children component, it is called "Component Composition"
 
 
+### DRY Principles
+DRY principle is "Don't Repeat Yourself", we should not repeat a logic if it exists already.
 
+<br>
+<br>
 
+# 81. Custom Hooks Part 1
+### What is a Custom Hook?
+- A custom hook is simply a JavaScript function that uses react hook like useState etc.
 
+- Custome hook's name should be started with "use".
 
+- The custom hook manages its own state.
+> Hooks always share their logic, not the states.
 
+### Why we use Custom Hooks?
+- The main purpose of custom hook is to avoid repeating and duplicating the code.
 
+- Custom hook let you extract and reuse **stateful logic** across multiple components rather than **state**.
 
+1. Reusability Without Duplication (DRY)
+2. Cleaner, More Readable Components
+3. Easier Maintenance & Testing
+4. Composing Hooks Together: we can build higher-level hooks by combining built-in hooks (useState, useEffect, useRef).
 
+<br>
+<br>
 
+# 82. Custom Hooks Part 2
+```
+Instead of:
+const [show, setShow] = useState(false);
+
+Create:
+useToogle()
+```
+
+```
+useToggle:
+
+import { useState } from "react";
+
+const useToggle = (initial = false) => {
+  const [value, setValue] = useState(initial);
+
+  const toggle = () => setValue((v) => !v);
+
+  return { value, toggle };
+};
+
+export default useToggle;
+```
+
+### Seperate Folder for Custome Hook
+We creaet a folder **hooks** in **src** folder to manage all custom hooks.
+
+<br>
+<br>
+
+# 83. useRef Hook
+### What is useRef()?
+useRef() is a React Hook that allows us **to store a value** or **access a DOM element** directly without causing a component to re-render when its value changes.
+
+### useRef() Hook Purpose
+useRef() is mainly used for two purposes:
+1. To access DOM elements (input, button, div, etc.).
+2. To store values that should persist between renders without triggering re-renders.
+
+### useRef() Syntax
+```
+import { useRef } from "react";
+
+const InputRef = useRef(null);
+
+Here:
+- useRef() creates a reference.
+- InputRef is the reference variable.
+- null is its initial value.
+- InputRef.current is used to access or update its stored value.
+
+```
+> We use useRef() hook inside the useEffect() hook
+
+### Practival Example of useRef()
+> When we press the Space button, it stops/ play the video. It is possible thru useRef() for capturing the Space button.
+
+<br>
+<br>
+
+# 84. useMemo Hook
+- Performance optimization
+- Used to remember the result of a calculation to avoid unnecessary recalculations.
+
+### useMemo() Syntax
+`const result = useMemo(() => a + b, [a, b]);`
 
 
 
@@ -1128,6 +1306,20 @@ Developers can easily switch from Babel to SWC in their Vite projects with minim
 
 ## Hot Module Replacement (HMR)
 **Hot Module Replacement (HMR)** is a development feature that updates modified code in a running application in real time without requiring a full browser page reload.
+
+
+# Create your own custom shortcut
+```
+For example, let's assign Ctrl + 3 to Markdown Preview.
+
+1. Open VS Code
+2. Press Ctrl + Shift + P
+3. Search for Preferences: Open Keyboard Shortcuts
+4. Search for Markdown: Open Preview
+5. Click the pencil icon next to the command
+6. Press your desired shortcut: Ctrl + 3
+7. Press Enter
+```
 
 <br>
 <br>

@@ -36,8 +36,9 @@ import Navbar2 from "./Components/Navbar2";
 import RouterUsers from "./Pages/RouterUsers";
 import RouterProducts from "./Pages/RouterProducts";
 
-// 79. Context API Basic (Step 2: Create Provider):
-import { UserContext } from "./UserContext";
+// 79. Context API Basic:
+// Step 2: Create Provider (UserContext):
+import { UserContext } from "./context/UserContext";
 import Home1 from "./Pages/Home1";
 
 // 80. Reusable Components & Patterns:
@@ -45,6 +46,23 @@ import Button from "./Components/Button";
 import Card from "./Components/Card";
 import ProductCard from "./Components/ProductCard";
 import ITProducts from "./Components/ITProducts";
+
+// 81. Custom Hooks Part 1:
+// Step 2: Create Provider (ThemeContext)
+import Counter1 from "./Components/Counter1";
+import Dashboard from "./Pages/Dashboard";
+import ThemeProvider from "./context/ThemeContext";
+
+// 83. useRef Hook:
+import InputActiveRef from "./Components/InputActiveRef";
+import ClickRef from "./Components/ClickRef";
+import InputPrevRef from "./Components/InputPrevRef";
+
+// 84. useMemo Hook:
+import FactorialMemo from "./Components/FactorialMemo"
+import ExpCalcMemo from "./Components/ExpCalcMemo";
+
+
 
 function App() {
   // Passing Props (Student Details) from Parent to Child:
@@ -59,7 +77,8 @@ function App() {
   // We are managing state in this Parent component (App.jsx) rather than managing in a child component (CounterButton.jsx), due to state lifting:
   const [count, setCount] = useState(0);
 
-  // 79. Context API Basic (Step 2: Create Provider):
+  // 79. Context API Basic:
+  // Step 2: Create Provider (UserContext):
   const user = { studentName: "Hamza", class: "V" };
 
   return (
@@ -158,22 +177,21 @@ function App() {
       {/* React Router Hook: useSearchParams, query strings: */}
       {/* <RouterProducts /> */}
       {/* ======================================== */}
-      {/* 79. Context API Basics */}
-      {/* See the files: App.jsx, Home.jsx, Profile.jsx, UserContext.js */}
-      {/* 79. Context API Basic (Step 2: Create Provider): */}
+      {/* 79. Context API Basic: */}
+      {/* Step 2: Create Provider (UserContext): */}
       {/* <UserContext.Provider value={user}>
-      <Home1 />
+        <Home1 />
       </UserContext.Provider> */}
       {/* ======================================== */}
       {/* 80. Reusable Components & Patterns */}
-      
+
       {/* Reusable Button */}
       {/* <Button text="Save"/> <br /> */}
       {/* <Button text="Delete" color="gray"/> */}
 
       {/* 80. Reusable Components & Patterns */}
       {/* This is a "children" component in which we are using "componnt composition" */}
-      <Card title="80. Reusable Components & Patterns">
+      {/* <Card title="80. Reusable Components & Patterns">
         <h2 className="text-lg font-bold">Topic Brief</h2>
         <ul className="list-disc list-inside space-y-1">
           <li>Reusable UI Components</li>
@@ -187,15 +205,35 @@ function App() {
         <br />
         <h2 className="text-2xl font-bold">DRY Principles</h2>
         <p>DRY principle is "Don't Repeat Yourself", we should not repeat a logic if it exists already.  </p>
-      </Card>
+      </Card> */}
 
       {/* 80. Reusable Components & Patterns */}
       {/* <ITProducts /> // NOT SHOWING */}
       {/* ======================================== */}
       {/* 81. Custom Hooks Part 1 */}
-    
-
-
+      {/* Custom hooks manage their own states: */}
+      {/* <Counter1 />
+      <Counter1 />
+      <Counter1 /> */}
+      {/* ======================================== */}
+      {/* 81. Custom Hooks Part 2 */}
+      {/* Step 2: Create Provider (ThemeContext)/ 
+          Step 3: Consume Context (ThemeContext) */}
+      {/* Dashboard will be embeded as a children */}
+      {/* <ThemeProvider>
+        <Dashboard />
+      </ThemeProvider> */}
+      {/* ======================================== */}
+      {/* 83. useRef Hook: */}
+      {/* <h1 className="text-4xl p-4 text-blue-600 font-bold">useRef Hook Examples</h1>
+      <InputActiveRef />
+      <ClickRef />
+      <InputPrevRef /> */}
+      {/* ======================================== */}
+      {/* 84. useMemo Hook */}
+      {/* <FactorialMemo /> */}
+      {/* <ExpCalcMemo /> */}
+      {/* ======================================== */}
       
     </>
   );
